@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.myHeader {
+  padding: 20px;
+  color: white;
+}
+.footer {
+  background-color: black;
+  padding: 10px;
+  color: white;
+}
+.modal-content {
+  padding: 50px;
+  width: 600px;
+  height: 300px;
+  background: rgb(0, 255, 85);
+}
+p {
+  background-color: white;
+}
+.btn {
+  font-size: 50px;
+}
+.close {
+  font-size: 20px;
+}
+.modal-bac {
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  display: none;
+}
+span {
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.active {
+  z-index: 10;
+  display: flex;
+  background-color: rgba(0, 0, 0, 0.5);
+}

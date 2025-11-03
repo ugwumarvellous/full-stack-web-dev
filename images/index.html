@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+    <div class="images">
+      <img src="images (1) - Copy.jpg" alt="blue-rose" class="flower" />
+      <img src="images (1).jpg" alt="blue-rose" class="flower" />
+      <img src="images (3) - Copy.jpg" alt="red-flower" class="flower" />
+      <img src="images (4) - Copy.jpg" alt="pink-rose" class="flower" />
+    </div>
+    </div>
+    <div class="modal">
+      <span><button class="btn">x</button></span>
+      <div class="modal-body">
+        <img src="" class="modal-img">
+        <span class="modal-text"></span>
+      </div>
+    </div>
+
+    <!-- <div id="myModal" class="modal">
+      <span class="close"> <button class="btn">x</button></span>
+      <div id="caption"></div>
+      <!-- <img src="" alt="" class="modal-content" id="imgInModal"> -->
+    </div>
+
+    <style>
+      .container {
+        max-width: 0%;
+        margin:5% auto;
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content:center;
+        text-align:center;
+        background-color: rgba(131,170,221,0.158);
+        border-radius: 15px;
+        padding:15px;
+      }
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: index 1;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+        pointer-events:none
+      }
+      .images{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-gap:10px;
+        max-width: 900px;
+        width:90%;
+        border-radius: 10px;
+
+
+     }
+     .images img{
+      width: 100%;
+      max-height: 50vh;
+      object-fit:cover;
+      cursor:pointer;
+      transition:0.3s ease-in;
+     }
+     .modal-body{
+      display: flex;
+      justify-content:center;
+      align-items:center;
+      min-height: 100vh;
+      flex-direction: column;
+     }
+      .modal.active{opacity: 1;
+      pointer-events: all;}
+      .close {
+        position: absolute;
+        top: 20%;
+        right: 30px;
+        color: #fff;
+        font-size: 40px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      .modal-img {
+        width:100%;
+
+        
+        max-width: 400px;
+        max-height:600%;
+     object-fit: cover;
+      }
+      
+      /* .flower-content {
+        display: grid;
+        grid-template-columns: 250px 250px 250px 250px;
+      }
+      .flower-content {
+        background-color: rgba(32, 32, 32, 0.2);
+        display: block;
+      }
+      .flower-container {
+        transform: scale ();
+      }
+      .bac {
+      } */
+      .modal.active .modal-img {
+        animation: zoom 0.3s, linear;
+      }
+      @keyframes zoom {
+        from {
+          transform: scale(0);
+        }
+        to {
+          transform: scale(1);
+        }
+      }
+    </style>
+    <script src="index.js"></script>
+  </body>
+</html> 

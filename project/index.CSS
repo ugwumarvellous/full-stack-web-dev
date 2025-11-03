@@ -1,0 +1,47 @@
+:root {
+  --primary-color: crimson;
+  --secondary-color: gray;
+  --light: white;
+  --dark: brown;
+
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+}
+main {
+  height: 100vh;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.accordian-container {
+  width: 40rem;
+  background-color: var(--light);
+  padding: var(--space-xl);
+  border-radius: 5px;
+}
+.accordian-container {
+  list-style-type: none;
+}
+.a-heading {
+  padding: var(--space-sm);
+
+  border-bottom: 1px solid;
+}
+.a-heading:hover {
+  cursor: pointer;
+}
+.info {
+  padding: var(--space-sm);
+  display: none;
+}
+.active {
+  display: block !important;
+}
+.active-border {
+}

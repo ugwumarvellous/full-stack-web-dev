@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="carousel">
+      <div class="slides">
+        <img src="images (10).jpg" alt="grid-0ne" />
+        <img src="images (4).jpg" alt="grid-two" />
+        <img src="images (8) - Copy.jpg" alt="grid-three" />
+      </div>
+      <div class="buttons">
+        <!-- <button class="prev">&#10094</button> -->
+
+        <!-- <button class="next">&#10095</button> -->
+        <button class="prev">></button>
+        <button class="next">></button>
+      </div>
+    </div>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .carousel {
+        display: relative;
+        width: 100%;
+        height: 70%;
+        overflow: hidden;
+        margin: auto;
+      }
+      .slides {
+        display: flex;
+        transition: transform 0.5s ease;
+      }
+      .slides img {
+        width: 50%;
+        height: 40%;
+        object-fit: cover;
+      }
+      .buttons {
+        position: absolute;
+        top: 50%;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+      }
+      button {
+        background: rgba(0, 0, 0, 0.151);
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        cursor: pointer;
+      }
+    </style>
+    <script src="index.js"></script>
+  </body>
+</html>
