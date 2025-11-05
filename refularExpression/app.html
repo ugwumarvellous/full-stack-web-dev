@@ -1,13 +1,41 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
+    <link rel="stylesheet" href="style.css" />
     <title>Document</title>
   </head>
   <body>
-  
+    <div class="container">
+      <div class="form-container">
+        <h1 class="text-center" style="text-align: center">LOGIN</h1>
+        <form action="">
+          <div class="mb-2">
+            <input
+              type="email"
+              class="input"
+              id="email"
+              placeholder="Enter your Email"
+            />
+            <p id="email-error" class="error"></p>
+          </div>
+          <div class="mb-2">
+            <input
+              type="password"
+              class="input"
+              id="password"
+              placeholder="Enter your Password"
+            />
+            <p id="email-error" class="error"></p>
+          </div>
+          <div class="mb-2">
+            <button class="btn">Sign in</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
     <script src="index.js"></script>
   </body>
 </html>
