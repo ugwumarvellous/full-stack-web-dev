@@ -26,7 +26,6 @@ function submitForm(e) {
   if (!error) {
 
     document.querySelectorAll(".error").forEach((e) => {
-      e.textContent = "";
     });
   }
 }
